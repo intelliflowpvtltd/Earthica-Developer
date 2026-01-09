@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Earthica Developer Gallery - View our project images.">
+    <title>Gallery | Earthica Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <div class="preloader">
+        <div class="preloader-logo">Earthica<span>.</span></div>
+    </div>
+
+    <!-- Top Header Bar -->
+    <div class="top-header">
+        <div class="container">
+            <div class="top-header-content">
+                <div class="top-header-left">
+                    <div class="top-header-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <a href="tel:+919876543210">+91 9876 543 210</a>
+                    </div>
+                    <div class="top-header-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <a href="mailto:info@earthicadeveloper.com">info@earthicadeveloper.com</a>
+                    </div>
+                </div>
+                <div class="top-header-right">
+                    <div class="top-header-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>Hyderabad, Telangana</span>
+                    </div>
+                    <div class="top-header-social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-earthica scrolled">
+        <div class="container">
+            <a class="navbar-brand navbar-brand-earthica" href="../index.html">Earthica<span>.</span></a>
+            <div class="navbar-center d-none d-lg-block">
+                <ul class="navbar-nav navbar-nav-earthica">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar-cta d-none d-lg-block">
+                <a href="contact.html" class="btn-site-visit"><i class="bi bi-calendar-check"></i> Site Visit</a>
+            </div>
+            <button class="navbar-toggler navbar-toggler-earthica d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <div class="navbar-toggler-icon-earthica"><span></span><span></span><span></span></div>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav navbar-nav-earthica flex-column mt-3">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item mt-2"><a href="contact.html" class="btn-site-visit"><i
+                                class="bi bi-calendar-check"></i> Site Visit</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Enhanced Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg" style="background-image: url('../assets/images/gallery-hero-bg.png');"></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="page-badge fade-in">
+                    <i class="bi bi-camera"></i>
+                    Visual Showcase
+                </span>
+                <h1 class="page-title fade-in stagger-1">Project<br>Gallery</h1>
+                <p class="page-subtitle fade-in stagger-2">
+                    Immerse yourself in stunning visuals of our developments —
+                    from architectural exteriors to luxurious interiors.
+                </p>
+                <div class="page-breadcrumb fade-in stagger-3">
+                    <a href="../index.html">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span>Gallery</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="fade-in">Visual Journey</h2>
+                <p class="section-subtitle fade-in stagger-1">Explore stunning visuals of our projects, architecture,
+                    and lifestyle.</p>
+            </div>
+
+            <div class="gallery-filter fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="exterior">Exterior</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+                <button class="filter-btn" data-filter="amenities">Amenities</button>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="exterior">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800"
+                            alt="Building Exterior">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="exterior">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800"
+                            alt="Apartment Building">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="exterior">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800"
+                            alt="Villa Exterior">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="interior">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800"
+                            alt="Living Room">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="interior">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800"
+                            alt="Modern Kitchen">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="interior">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=800" alt="Bedroom">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="amenities">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=800"
+                            alt="Swimming Pool">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="amenities">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800"
+                            alt="Fitness Center">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item fade-in" data-category="amenities">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800" alt="Garden">
+                        <div class="gallery-item-overlay">
+                            <div class="gallery-item-icon"><i class="bi bi-arrows-fullscreen"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title fade-in">Want to See More?</h2>
+                <p class="cta-text fade-in stagger-1">Schedule a site visit to experience our projects in person.</p>
+                <div class="fade-in stagger-2">
+                    <a href="contact.html" class="btn-earthica btn-primary-earthica btn-lg-earthica">Book a Site Visit
+                        <i class="bi bi-calendar-check"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <a href="../index.html" class="footer-logo">Earthica<span>.</span></a>
+                    <p class="footer-description">Building exceptional living spaces in Hyderabad with quality and
+                        innovation.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Projects</h5>
+                    <ul class="footer-links">
+                        <li><a href="projects.html">Earthica Heights</a></li>
+                        <li><a href="projects.html">Earthica Villas</a></li>
+                        <li><a href="projects.html">Earthica Greens</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon"><i class="bi bi-geo-alt"></i></div>
+                        <div class="footer-contact-text"><strong>Address</strong>Hyderabad, Telangana, India</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon"><i class="bi bi-telephone"></i></div>
+                        <div class="footer-contact-text"><strong>Phone</strong>+91 9876 543 210</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon"><i class="bi bi-envelope"></i></div>
+                        <div class="footer-contact-text"><strong>Email</strong>info@earthicadeveloper.com</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="footer-copyright text-center">© 2024 <a href="../index.html">Earthica Developer</a>. All
+                    Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top"><i class="bi bi-chevron-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/components.js"></script>
+</body>
+
+</html>
